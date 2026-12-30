@@ -1,20 +1,4 @@
 tsParticles.load("particles", {
-    backgroundMask: {
-        enable: true,
-        cover: {
-            value: {
-                r: 253,
-                g: 249,
-                b: 239
-            }
-        }
-    },
-    background: {
-        image:
-            "linear-gradient(180deg, rgba(253,249,239,1) 0%, rgba(237,242,232,1) 100%)",
-        size: "100% 100%",
-        repeat: "no-repeat"
-    },
     fullScreen: {
         enable: true,
         zIndex: -1
