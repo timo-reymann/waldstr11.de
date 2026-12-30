@@ -3,15 +3,15 @@ tsParticles.load("particles", {
         enable: true,
         cover: {
             value: {
-                r: 0,
-                g: 0,
-                b: 0
+                r: 253,
+                g: 249,
+                b: 239
             }
         }
     },
     background: {
         image:
-            "linear-gradient(180deg, rgba(255,0,0,1) 0%, rgba(255,154,0,1) 10%, rgba(208,222,33,1) 20%, rgba(79,220,74,1) 30%, rgba(63,218,216,1) 40%, rgba(47,201,226,1) 50%, rgba(28,127,238,1) 60%, rgba(95,21,242,1) 70%, rgba(186,12,248,1) 80%, rgba(251,7,217,1) 90%, rgba(255,0,0,1) 100%)",
+            "linear-gradient(180deg, rgba(253,249,239,1) 0%, rgba(237,242,232,1) 100%)",
         size: "100% 100%",
         repeat: "no-repeat"
     },
@@ -21,11 +21,7 @@ tsParticles.load("particles", {
     },
     particles: {
         color: {
-            value: "#000000",
-            animation: {
-                enable: true,
-                speed: 30
-            }
+            value: ["#74c69d", "#40916c", "#1b4332"]
         },
         move: {
             direction: "bottom",
@@ -40,21 +36,14 @@ tsParticles.load("particles", {
             }
         },
         number: {
-            value: 500,
+            value: 400,
             density: {
                 enable: true,
                 area: 800
             }
         },
         opacity: {
-            value: 1,
-            animation: {
-                enable: false,
-                startValue: "max",
-                destroy: "min",
-                speed: 0.3,
-                sync: true
-            }
+            value: 0.8
         },
         rotate: {
             value: {
@@ -82,27 +71,12 @@ tsParticles.load("particles", {
             }
         },
         shape: {
-            type: ["triangle", "circle", "square"]
+            type: ["triangle", "circle"]
         },
         size: {
             value: {
                 min: 3,
                 max: 5
-            }
-        },
-        roll: {
-            darken: {
-                enable: true,
-                value: 30
-            },
-            enlighten: {
-                enable: true,
-                value: 30
-            },
-            enable: true,
-            speed: {
-                min: 15,
-                max: 25
             }
         },
         wobble: {
