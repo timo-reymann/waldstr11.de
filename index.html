@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Welcome - D33pWeb | Waldstr. 11</title>
+    <title>Willkommen - Waldstr. 11</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="theme-color" content="#D65108"/>
+    <meta name="theme-color" content="#1b4332"/>
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <link rel="icon" href="favicon.ico">
     <meta charset="utf8">
@@ -27,7 +27,8 @@
             align-items: center;
             justify-content: center;
             flex-direction: column;
-            color: white;
+            color: #1b4332;
+            background: linear-gradient(180deg, #fdf9ef 0%, #edf2e8 100%);
             line-height: 1.4;
             font-size: 100%;
         }
@@ -38,7 +39,7 @@
         }
 
         #dialogBox {
-            background: rgb(77 77 72 / 60%);
+            background: rgb(253 249 239 / 65%);
             backdrop-filter: blur(6px);
             padding: 10px;
             display: flex;
@@ -55,7 +56,7 @@
                 flex-direction: column;
             }
 
-            #dialogBox svg {
+            #dialogBox img {
                 max-height: 10em;
             }
         }
@@ -64,17 +65,20 @@
             margin: 10px;
         }
 
-        #dialogBox svg {
+        #dialogBox img {
             display: block;
             max-height: 15em;
             border-radius: 10px;
         }
 
-        a, .rainbow-text {
+        a, .accent-text {
             text-decoration: none;
-            background-image: linear-gradient(to left, violet, #7e24c0, #9999e2, green, yellow, orange, red);
-            -webkit-background-clip: text;
-            color: transparent;
+            color: #2d6a4f;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
 
         blockquote {
@@ -82,13 +86,13 @@
             margin-right: auto;
             display: block;
             padding-left: 10px;
-            border-left: 5px solid #ccc;
+            border-left: 5px solid #74c69d;
             quotes: "\201C" "\201D" "\2018" "\2019";
             max-width: 50rem;
         }
 
         blockquote:before {
-            color: #ccc;
+            color: #74c69d;
             content: open-quote;
             font-size: 4em;
             line-height: 0.1em;
@@ -116,9 +120,9 @@
         }
 
         .lang-picker {
-            background: rgb(255 255 255 / 30%);
+            background: rgb(27 67 50 / 55%);
             padding: 10px;
-            color: black;
+            color: #fdf9ef;
             height: 20px;
             display: flex;
             align-items: center;
@@ -135,7 +139,7 @@
         }
 
         .flag.active {
-            text-shadow: #FFF 0px 0px 5px, #FFF 0px 0px 10px, #FFF 0px 0px 15px, #FF2D95 0px 0px 20px, #FF2D95 0px 0px 30px, #FF2D95 0px 0px 40px, #FF2D95 0px 0px 50px, #FF2D95 0px 0px 75px;
+            text-shadow: #fdf9ef 0px 0px 5px, #fdf9ef 0px 0px 10px, #fdf9ef 0px 0px 15px, #74c69d 0px 0px 20px, #74c69d 0px 0px 30px, #74c69d 0px 0px 40px, #40916c 0px 0px 50px, #40916c 0px 0px 75px;
         }
 
         .flag:hover {
@@ -177,16 +181,9 @@
 <!-- tsParticles container -->
 <div id="particles"></div>
 <div id="dialogBox">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 777 480">
-        <path fill="#770088" d="M0 0h777v480H0z"/>
-        <path fill="#004CFF" d="M0 0h777v400H0z"/>
-        <path fill="#028121" d="M0 0h777v320H0z"/>
-        <path fill="#FFEE00" d="M0 0h777v240H0z"/>
-        <path fill="#FF8D00" d="M0 0h777v160H0z"/>
-        <path fill="#E50000" d="M0 0h777v80H0z"/>
-    </svg>
+    <img src="./img/logo.png" alt="Waldstr. 11">
     <div class="content-div de">
-        <h1>Willkommen im House of the <span class="rainbow-text">Rainbow</span>!</h1>
+        <h1>Willkommen auf der <span class="accent-text">Waldstr. 11</span>!</h1>
         <p class="wlan-note hidden">
             Mit dem Zugriff auf das Gäste-WLAN stimmst du vielleicht dem <a
                 href="https://de.wikipedia.org/wiki/Manifest_der_Kommunistischen_Partei">Manifest der kommunistischen
@@ -213,7 +210,7 @@
         </blockquote>
     </div>
     <div class="content-div en hidden">
-        <h1>Welcome to the House of the <span class="rainbow-text">Rainbow</span>!</h1>
+        <h1>Welcome to <span class="accent-text">Waldstr. 11</span>!</h1>
         <p class="wlan-note hidden"> By accessing the guest WLAN you might agree to the
             <a
                     href="https://en.wikipedia.org/wiki/The_Communist_Manifesto">The Communist Manifesto</a>.
@@ -241,7 +238,6 @@
     </div>
 </div>
 <div class="spacer"></div>
-<script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
 <script src="./js/particles.js"></script>
 <script>
     document.addEventListener("DOMContentLoaded", () => {
